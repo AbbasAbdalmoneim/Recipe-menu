@@ -22,6 +22,9 @@ body {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 p {
@@ -33,8 +36,7 @@ p {
   border-radius: 15px;
   padding-bottom: 20px;
   margin: auto;
-  margin-top: 225px;
-  margin-bottom: 225px;;
+   
 }
 
 .just {
@@ -118,4 +120,19 @@ li {
 
 .values {
    color: var(--brown);
+}
+
+@media (max-width:375) {
+  .container {
+    width: 90%;
+    border-radius: 10px;
+  }
+
+  .just {
+    padding: 15px;
+  }
+
+  .menue-img { 
+    height: auto;
+  }
 }
