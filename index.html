@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunny Side · All-day breakfast kitchen</title>
+    <meta name="description" content="Sunny Side is an all-day breakfast kitchen in Zamalek, Cairo. See the menu and book a table." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="Sunny Side home">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#F3E5D7" />
+            <path d="M16 4c5.5 0 9.5 3.2 10.6 8.3.9 4.4 4.4 6.2 1.8 11-2.4 4.4-7.6 5.7-12.4 5.7S6 27.7 3.6 23.3c-2.6-4.8.9-6.6 1.8-11C6.5 7.2 10.5 4 16 4Z" fill="#FFFDF9" />
+            <circle cx="16" cy="17" r="6" fill="#E2A33B" />
+          </svg>
+          <span>Sunny Side</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" /></svg>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="#menu">Menu</a>
+          <a href="#story">Our story</a>
+          <a href="#visit">Visit</a>
+          <a class="btn btn-small" href="#book">Book a table</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero / poster -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">All-day breakfast kitchen · Zamalek, Cairo</p>
+            <h1>Slow mornings, served all day.</h1>
+            <p class="lead">
+              Fluffy omelettes, stacked pancakes and strong coffee, cooked to order from eight in the morning until six in the evening.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="#menu">See the menu</a>
+              <a class="btn btn-ghost" href="#book">Book a table</a>
+            </div>
+            <dl class="hero-facts">
+              <div><dt>Open daily</dt><dd>8:00 AM – 6:00 PM</dd></div>
+              <div><dt>Eggs</dt><dd>Free-range only</dd></div>
+              <div><dt>Bread</dt><dd>Baked every morning</dd></div>
+            </dl>
+          </div>
+
+          <div class="hero-media">
+            <div class="arch">
+              <img src="images/omelette.jpeg" alt="A folded omelette with spinach, herbs and a slice of toast" width="1312" height="600" />
+            </div>
+            <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="badge-circle" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0" /></defs>
+              <circle cx="100" cy="100" r="98" fill="#854632" />
+              <text><textPath href="#badge-circle" textLength="462" lengthAdjust="spacing">Fresh every morning · Fresh every morning · </textPath></text>
+              <circle cx="100" cy="100" r="30" fill="#E2A33B" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Omelettes</span><span>Shakshuka</span><span>Buttermilk pancakes</span><span>French toast</span><span>Fresh juice</span><span>Iced latte</span>
+          <span>Omelettes</span><span>Shakshuka</span><span>Buttermilk pancakes</span><span>French toast</span><span>Fresh juice</span><span>Iced latte</span>
+        </div>
+      </div>
+
+      <!-- Signature dish -->
+      <section class="signature" aria-labelledby="signature-title">
+        <div class="container signature-grid">
+          <div class="signature-media">
+            <img src="images/omelette.jpeg" alt="Close-up of the Simple Omelette" loading="lazy" width="1312" height="600" />
+          </div>
+          <div class="signature-copy">
+            <p class="eyebrow">House favourite</p>
+            <h2 id="signature-title">The Simple Omelette</h2>
+            <p>
+              Three free-range eggs, folded soft over cheese, spinach and herbs. It is the dish we cook more than any other, and the one we judge ourselves by.
+            </p>
+            <p class="price-line"><span>145 EGP</span> · Ready in about 10 minutes</p>
+            <a class="link-arrow" href="omelette.html">
+              See how we make it
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section id="menu" class="menu" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="menu-head">
+            <div>
+              <p class="eyebrow">Served all day</p>
+              <h2 id="menu-title">The menu</h2>
+            </div>
+            <div class="menu-filters" role="group" aria-label="Filter the menu">
+              <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="chip" data-filter="eggs" aria-pressed="false">Eggs</button>
+              <button type="button" class="chip" data-filter="griddle" aria-pressed="false">Pancakes &amp; toast</button>
+              <button type="button" class="chip" data-filter="bowls" aria-pressed="false">Bowls</button>
+              <button type="button" class="chip" data-filter="drinks" aria-pressed="false">Drinks</button>
+            </div>
+          </div>
+
+          <div class="menu-grid">
+            <section class="menu-group" data-category="eggs" aria-labelledby="cat-eggs">
+              <h3 id="cat-eggs">Eggs</h3>
+              <ul>
+                <li>
+                  <div class="item-row"><a class="item-name" href="omelette.html">Simple Omelette</a><span class="dots" aria-hidden="true"></span><span class="item-price">145</span></div>
+                  <p>Three free-range eggs folded over cheese, spinach and herbs.</p>
+                  <span class="tag">House favourite</span>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Shakshuka</span><span class="dots" aria-hidden="true"></span><span class="item-price">160</span></div>
+                  <p>Eggs poached in spiced tomato and pepper sauce, with warm bread.</p>
+                  <span class="tag">Vegetarian</span>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Eggs Benedict</span><span class="dots" aria-hidden="true"></span><span class="item-price">195</span></div>
+                  <p>Poached eggs, smoked turkey and hollandaise on a toasted muffin.</p>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Ful &amp; Fried Egg</span><span class="dots" aria-hidden="true"></span><span class="item-price">120</span></div>
+                  <p>Slow-cooked fava beans with olive oil, cumin and a crispy fried egg.</p>
+                  <span class="tag">Vegetarian</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="menu-group" data-category="griddle" aria-labelledby="cat-griddle">
+              <h3 id="cat-griddle">Pancakes &amp; toast</h3>
+              <ul>
+                <li>
+                  <div class="item-row"><span class="item-name">Buttermilk Pancakes</span><span class="dots" aria-hidden="true"></span><span class="item-price">150</span></div>
+                  <p>A stack of three with maple syrup and salted butter.</p>
+                  <span class="tag">Vegetarian</span>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Brioche French Toast</span><span class="dots" aria-hidden="true"></span><span class="item-price">165</span></div>
+                  <p>Cinnamon custard, mixed berries and whipped cream.</p>
+                  <span class="tag">Vegetarian</span>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Avocado Toast</span><span class="dots" aria-hidden="true"></span><span class="item-price">175</span></div>
+                  <p>Sourdough, smashed avocado, chili flakes and lemon. Add an egg for 30.</p>
+                  <span class="tag">Vegan</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="menu-group" data-category="bowls" aria-labelledby="cat-bowls">
+              <h3 id="cat-bowls">Bowls</h3>
+              <ul>
+                <li>
+                  <div class="item-row"><span class="item-name">Yogurt &amp; Granola</span><span class="dots" aria-hidden="true"></span><span class="item-price">130</span></div>
+                  <p>Greek yogurt, house granola, honey and seasonal fruit.</p>
+                  <span class="tag">Vegetarian</span>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Halloumi Bowl</span><span class="dots" aria-hidden="true"></span><span class="item-price">185</span></div>
+                  <p>Grilled halloumi, quinoa, tomato, cucumber and fresh mint.</p>
+                  <span class="tag">Vegetarian</span>
+                </li>
+              </ul>
+            </section>
+
+            <section class="menu-group" data-category="drinks" aria-labelledby="cat-drinks">
+              <h3 id="cat-drinks">Drinks</h3>
+              <ul>
+                <li>
+                  <div class="item-row"><span class="item-name">Fresh Orange Juice</span><span class="dots" aria-hidden="true"></span><span class="item-price">70</span></div>
+                  <p>Squeezed to order.</p>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Iced Spanish Latte</span><span class="dots" aria-hidden="true"></span><span class="item-price">95</span></div>
+                  <p>Double espresso, condensed milk and cold milk over ice.</p>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Mint Lemonade</span><span class="dots" aria-hidden="true"></span><span class="item-price">75</span></div>
+                  <p>Blended with fresh mint and a little cane sugar.</p>
+                </li>
+                <li>
+                  <div class="item-row"><span class="item-name">Iced Hibiscus</span><span class="dots" aria-hidden="true"></span><span class="item-price">60</span></div>
+                  <p>Cold-brewed karkade, lightly sweetened.</p>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <p class="menu-note">All prices in Egyptian pounds and include VAT. Ask us about allergens before you order.</p>
+        </div>
+      </section>
+
+      <!-- Story -->
+      <section id="story" class="story" aria-labelledby="story-title">
+        <div class="container story-grid">
+          <div class="story-copy">
+            <p class="eyebrow">Our story</p>
+            <h2 id="story-title">Breakfast deserves the same care as dinner.</h2>
+            <p>
+              Sunny Side started with one rule: no rushing the first meal of the day. We crack every egg to order, bake our bread before the doors open, and keep the kitchen running until the evening, because good mornings don't always start at eight.
+            </p>
+          </div>
+          <ul class="values">
+            <li>
+              <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M16 4c5 0 9 6.5 9 13a9 9 0 0 1-18 0C7 10.5 11 4 16 4Z" fill="none" stroke="currentColor" stroke-width="1.75" /></svg>
+              <div>
+                <h3>Free-range eggs</h3>
+                <p>From small farms outside Cairo, delivered three times a week.</p>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M5 18c0-6 5-10 11-10s11 4 11 10v6H5v-6Z M11 13v3 M16 11v4 M21 13v3" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" /></svg>
+              <div>
+                <h3>Baked each morning</h3>
+                <p>Sourdough, brioche and muffins come out of the oven before 7 AM.</p>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.75" /><path d="M16 10v6l4 3" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" /></svg>
+              <div>
+                <h3>Served until 6 PM</h3>
+                <p>The whole menu, all day. Pancakes at four are allowed here.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Visit + booking -->
+      <section id="visit" class="visit" aria-labelledby="visit-title">
+        <div class="container visit-grid">
+          <div class="visit-info">
+            <p class="eyebrow">Visit us</p>
+            <h2 id="visit-title">Come hungry.</h2>
+            <dl class="hours">
+              <div><dt>Saturday – Thursday</dt><dd>8:00 AM – 6:00 PM</dd></div>
+              <div><dt>Friday</dt><dd>9:00 AM – 6:00 PM</dd></div>
+            </dl>
+            <p class="address">
+              <strong>Zamalek, Cairo</strong><br />
+              Walk-ins are welcome. On weekends we suggest booking ahead.
+            </p>
+          </div>
+
+          <div id="book" class="booking">
+            <form id="booking-form" novalidate>
+              <h3>Book a table</h3>
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error" />
+                <p class="error" id="name-error" hidden>Please tell us your name.</p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[0-9+\s\-]{8,}" aria-describedby="phone-help phone-error" />
+                <p class="help" id="phone-help">We'll text you to confirm.</p>
+                <p class="error" id="phone-error" hidden>Please enter a valid phone number.</p>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="date">Date</label>
+                  <input id="date" name="date" type="date" required aria-describedby="date-error" />
+                  <p class="error" id="date-error" hidden>Pick a day.</p>
+                </div>
+                <div class="field">
+                  <label for="time">Time</label>
+                  <select id="time" name="time" required aria-describedby="time-error">
+                    <option value="">Choose</option>
+                    <option>8:00 AM</option><option>8:30 AM</option><option>9:00 AM</option><option>9:30 AM</option>
+                    <option>10:00 AM</option><option>10:30 AM</option><option>11:00 AM</option><option>11:30 AM</option>
+                    <option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>1:30 PM</option>
+                    <option>2:00 PM</option><option>2:30 PM</option><option>3:00 PM</option><option>3:30 PM</option>
+                    <option>4:00 PM</option><option>4:30 PM</option><option>5:00 PM</option>
+                  </select>
+                  <p class="error" id="time-error" hidden>Pick a time.</p>
+                </div>
+                <div class="field">
+                  <label for="guests">Guests</label>
+                  <select id="guests" name="guests">
+                    <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="notes">Notes <span class="optional">(optional)</span></label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Birthday, high chair, allergies…"></textarea>
+              </div>
+              <button class="btn btn-block" type="submit">Request table</button>
+            </form>
+
+            <div class="booking-success" id="booking-success" hidden tabindex="-1">
+              <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#F3E5D7" /><path d="M15 24.5l6 6 12-13" fill="none" stroke="#854632" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <h3>Request received</h3>
+              <p id="booking-summary"></p>
+              <button class="btn btn-ghost" type="button" id="booking-again">Book another table</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="logo" href="index.html">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#3A2A22" />
+            <circle cx="16" cy="17" r="6" fill="#E2A33B" />
+          </svg>
+          <span>Sunny Side</span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#menu">Menu</a>
+          <a href="omelette.html">Signature dish</a>
+          <a href="#story">Our story</a>
+          <a href="#book">Book a table</a>
+        </nav>
+        <p class="copyright">© <span data-year>2026</span> Sunny Side, Zamalek</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

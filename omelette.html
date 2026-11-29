@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Omelette · Sunny Side</title>
+    <meta name="description" content="How Sunny Side makes its signature Simple Omelette: ingredients, steps and nutrition." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="Sunny Side home">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#F3E5D7" />
+            <path d="M16 4c5.5 0 9.5 3.2 10.6 8.3.9 4.4 4.4 6.2 1.8 11-2.4 4.4-7.6 5.7-12.4 5.7S6 27.7 3.6 23.3c-2.6-4.8.9-6.6 1.8-11C6.5 7.2 10.5 4 16 4Z" fill="#FFFDF9" />
+            <circle cx="16" cy="17" r="6" fill="#E2A33B" />
+          </svg>
+          <span>Sunny Side</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Open menu</span>
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" /></svg>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <a href="index.html#menu">Menu</a>
+          <a href="index.html#story">Our story</a>
+          <a href="index.html#visit">Visit</a>
+          <a class="btn btn-small" href="index.html#book">Book a table</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="dish">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html#menu">Menu</a></li>
+            <li><a href="index.html#menu">Eggs</a></li>
+            <li aria-current="page">Simple Omelette</li>
+          </ol>
+        </nav>
+
+        <section class="dish-hero">
+          <div class="dish-media">
+            <img src="images/omelette.jpeg" alt="A folded omelette with spinach, herbs and a slice of toast" width="1312" height="600" />
+          </div>
+          <div class="dish-summary">
+            <p class="eyebrow">Eggs · House favourite</p>
+            <h1>Simple Omelette</h1>
+            <p class="lead">
+              An easy and quick dish, perfect for any meal. Beaten eggs cooked to perfection, filled with your choice of cheese, vegetables or meats.
+            </p>
+            <div class="dish-order">
+              <p class="dish-price">145 <span>EGP</span></p>
+              <a class="btn" href="index.html#book">Book a table</a>
+            </div>
+            <dl class="prep">
+              <div><dt>Total</dt><dd>About 10 min</dd></div>
+              <div><dt>Preparation</dt><dd>5 min</dd></div>
+              <div><dt>Cooking</dt><dd>5 min</dd></div>
+            </dl>
+          </div>
+        </section>
+
+        <div class="dish-body">
+          <section class="ingredients" aria-labelledby="ingredients-title">
+            <h2 id="ingredients-title">Ingredients</h2>
+            <ul>
+              <li>2–3 large eggs</li>
+              <li>Salt, to taste</li>
+              <li>Pepper, to taste</li>
+              <li>1 tablespoon of butter or oil</li>
+              <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+            </ul>
+          </section>
+
+          <section class="instructions" aria-labelledby="instructions-title">
+            <h2 id="instructions-title">How we make it</h2>
+            <ol>
+              <li><strong>Beat the eggs.</strong> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. A tablespoon of water or milk makes it fluffier.</li>
+              <li><strong>Heat the pan.</strong> Place a non-stick frying pan over medium heat and add butter or oil.</li>
+              <li><strong>Cook the omelette.</strong> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan so the eggs coat the surface evenly.</li>
+              <li><strong>Add the fillings.</strong> When the edges begin to set but the middle is still slightly runny, sprinkle the fillings over one half.</li>
+              <li><strong>Fold and serve.</strong> Lift one edge and fold it over the fillings. Cook for another minute, then slide it onto a plate.</li>
+              <li><strong>Enjoy.</strong> Serve hot, with extra salt and pepper if needed.</li>
+            </ol>
+          </section>
+        </div>
+
+        <section class="nutrition" aria-labelledby="nutrition-title">
+          <div>
+            <h2 id="nutrition-title">Nutrition</h2>
+            <p>Values per serving, without the optional fillings.</p>
+          </div>
+          <table>
+            <tbody>
+              <tr><th scope="row">Calories</th><td>277 kcal</td></tr>
+              <tr><th scope="row">Carbs</th><td>0 g</td></tr>
+              <tr><th scope="row">Protein</th><td>20 g</td></tr>
+              <tr><th scope="row">Fat</th><td>22 g</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="more" aria-labelledby="more-title">
+          <h2 id="more-title">You might also like</h2>
+          <ul>
+            <li><a href="index.html#menu"><span>Shakshuka</span><span>160 EGP</span></a></li>
+            <li><a href="index.html#menu"><span>Eggs Benedict</span><span>195 EGP</span></a></li>
+            <li><a href="index.html#menu"><span>Buttermilk Pancakes</span><span>150 EGP</span></a></li>
+          </ul>
+          <a class="link-arrow" href="index.html#menu">
+            Back to the full menu
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="logo" href="index.html">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" fill="#3A2A22" />
+            <circle cx="16" cy="17" r="6" fill="#E2A33B" />
+          </svg>
+          <span>Sunny Side</span>
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html#menu">Menu</a>
+          <a href="omelette.html">Signature dish</a>
+          <a href="index.html#story">Our story</a>
+          <a href="index.html#book">Book a table</a>
+        </nav>
+        <p class="copyright">© <span data-year>2026</span> Sunny Side, Zamalek</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
